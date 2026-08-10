@@ -51,7 +51,8 @@
     "@types/express": "^5.0.6",
     "@types/node": "^22.19.21",
     "ts-builds": "^3.2.0",
-    "tsdown": "^0.22.2"
+    "tsdown": "^0.22.2",
+    "unrun": "^0.3.1"
   },
   "type": "module",
   "bin": {
